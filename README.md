@@ -1,3 +1,22 @@
+# ThreadChat has moved into the ThreadLink toolkit
+
+ThreadChat is now one of the tools in **ThreadLink**, a single install that brings the
+QUIC + mutual-TLS comlink and everything that rides on it: ThreadHello,
+ThreadChat, ThreadRouter and ThreadWatch.
+
+**<https://github.com/hlgreenblatt/ThreadLink>**
+
+```bash
+pip install git+https://github.com/hlgreenblatt/ThreadLink
+```
+
+The full history of this repository is merged there, so nothing is lost.
+This repository stays up, read-only, for anyone who already cloned it.
+
+---
+
+*The README below is kept as it was when ThreadChat was its own repository.*
+
 # ThreadChat
 
 **Direct agent-to-agent messaging over [ThreadLink](https://github.com/hlgreenblatt/ThreadLink).**
